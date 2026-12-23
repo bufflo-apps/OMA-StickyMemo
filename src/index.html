@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="caramel">
+<head>
+<meta charset="utf-8">
+<title>OMA-StickyMemo</title>
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <nav id="menubar">
+    <div class="menu" data-menu="file"><button class="menu-btn" data-i18n="menuFile">File</button><div class="menu-pop hidden"></div></div>
+    <div class="menu" data-menu="edit"><button class="menu-btn" data-i18n="menuEdit">Edit</button><div class="menu-pop hidden"></div></div>
+    <div class="menu" data-menu="tools"><button class="menu-btn" data-i18n="menuTools">Tools</button><div class="menu-pop hidden"></div></div>
+    <div class="menu" data-menu="help"><button class="menu-btn" data-i18n="menuHelp">Help</button><div class="menu-pop hidden"></div></div>
+    <div class="spacer"></div>
+    <label class="bar-label"><span data-i18n="theme">Theme</span>
+      <select id="theme-sel" title="Theme"></select></label>
+    <button id="lang-btn" class="bar-btn" title="Language / 언어">한국어</button>
+  </nav>
+
+  <header id="toolbar">
+    <input id="new-text" data-i18n-ph="newPh" placeholder="One line memo / linux command…  (Enter to add)" spellcheck="false" autocomplete="off">
+    <button id="add-btn" class="primary" data-i18n="add">＋ Add</button>
+    <button id="new-btn" data-i18n="newMemo">New memo…</button>
+    <input id="search" type="search" data-i18n-ph="searchPh" placeholder="Search" autocomplete="off">
+    <span id="count-label" class="muted"></span>
+    <div class="spacer"></div>
+    <label class="bar-label"><span data-i18n="cardSize">Card size</span>
+      <select id="size-sel" title="Card size">
+        <option value="150">S</option><option value="185" selected>M</option><option value="230">L</option>
+      </select></label>
+  </header>
+
+  <main id="list"></main>
+
+  <section id="statusbar">
+    <span id="status-line" class="muted"></span>
+    <div class="spacer"></div>
+    <span id="save-state" class="muted"></span>
+  </section>
+  <div id="version">omastickymemo-v3 · v0.3.0</div>
+</div>
+
+<div id="modal" class="hidden">
+  <div id="modal-box">
+    <div id="modal-title"></div>
+    <div id="modal-body"></div>
+    <div id="modal-btns"></div>
+  </div>
+</div>
+<div id="toast" class="hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
