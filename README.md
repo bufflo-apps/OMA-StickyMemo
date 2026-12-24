@@ -1,5 +1,7 @@
 # OMA-StickyMemo
 
+![OMA-StickyMemo screenshot](docs/screenshot.png)
+
 Square post-it memo cards for Linux (OneMoreApp), split from the
 BuffloALL v11 memo module. Rust + Tauri. Pastel caramel icon and theme
 by default, 10 themes, English default / Korean saved. Program name in
