@@ -5,7 +5,7 @@
  "kind": "linux",
  "version": "v3",
  "display_version": "0.3.0",
- "released_at": "2026-12-25",
+ "released_at": "2026-12-27",
  "summary": "Post-it memo split from BuffloALL v11 memo module only: square post-it card grid (slight rotation, folded corner), 12 background colors random on add and saved per memo, one-line add with Enter + multi-line New memo editor, edit (button or double-click), delete with confirmation, live search, pin to top (pinned first, then newest), color picker (12 swatches), copy button, date on card. Auto-saves every change to ~/.local/share/omastickymemo/memos.json (tmp+rename, .bak kept); status line + completion toast for every add/edit/delete/pin/color/import, never silent. Tools > Import from BuffloALL merges ~/.local/share/buffloall/memos.json (duplicates skipped, source untouched) only on user confirm; nothing auto-runs, no password/token. Pastel caramel post-it icon (no face-like elements), caramel theme default, 10 themes, English default / Korean saved, program name in title bar only, File/Edit/Tools/Help menu, version omastickymemo-v2 v0.2.0 in footer. v2: undo delete (8s toast button, restores text/date/pin/color), Tools > Export backup copies all memos to a timestamped JSON in Downloads after preview+confirm, card size S/M/L saved, MIT LICENSE included.",
  "category": "데스크톱·유틸리티",
  "title_ko": "OMA-StickyMemo",
