@@ -1,0 +1,68 @@
+{
+  "apps": [
+    {
+      "id": "omastickymemo",
+      "name": "OMA-StickyMemo",
+      "kind": "desktop",
+      "zip_prefix": "omastickymemo",
+      "latest": "v4",
+      "github": "",
+      "site": "",
+      "links": [],
+      "alarm_seen_version": "",
+      "last_run_method": "",
+      "design": "Post-it memo split from BuffloALL v11 memo module only: square post-it card grid (slight rotation, folded corner), 12 background colors random on add and saved per memo, one-line add with Enter + multi-line New memo editor, edit (button or double-click), delete with confirmation, live search, pin to top (pinned first, then newest), color picker (12 swatches), copy button, date on card. Auto-saves every change to ~/.local/share/omastickymemo/memos.json (tmp+rename, .bak kept); status line + completion toast for every add/edit/delete/pin/color/import, never silent. Tools > Import from BuffloALL merges ~/.local/share/buffloall/memos.json (duplicates skipped, source untouched) only on user confirm; nothing auto-runs, no password/token. Pastel caramel post-it icon (no face-like elements), caramel theme default, 10 themes, English default / Korean saved, program name in title bar only, File/Edit/Tools/Help menu, version omastickymemo-v4 v0.4.0 in footer. v2: undo delete (8s toast button, restores text/date/pin/color), Tools > Export backup copies all memos to a timestamped JSON in Downloads after preview+confirm, card size S/M/L saved, MIT LICENSE included. v4 common rules: #tags extracted from text with filter chips (search covers tags), checklist lines - [ ]/- [x] clickable with done/total badge and editor insert button, due date in editor with overdue/today/D-n badge, markdown subset rendering (heading/bold/italic/code/list/link, escaped first, link click copies), trash soft-delete with restore/permanent-delete/empty-trash (confirmations) plus 8s undo, incremental card refresh (DOM nodes reused, only changed cards re-render, scroll kept), debounced auto-save (500ms coalesce via memo_save_all, flush on hide/close; search/settings debounced too), CSP in tauri.conf.json and index.html meta. Schema additive (tags/due_at/trashed_at serde defaults) so v3 memos.json loads unchanged.",
+      "features": [
+        "Square post-it card grid, pinned first then newest first",
+        "12 background colors: random on add, saved per memo, changeable via palette",
+        "Add one line with Enter or multi-line with New memo; edit by button or double-click",
+        "Delete only after confirmation; live search; pin/unpin; copy to clipboard",
+        "Auto-save to local memos.json on every change (.bak backup kept)",
+        "Status line + completion notice for every change",
+        "Import from BuffloALL on confirm (merge, duplicates skipped, source untouched)",
+        "Pastel caramel icon/theme, 10 themes, English default / Korean saved, version in footer",
+        "Undo delete within 8 seconds (exact restore)",
+        "Export backup to Downloads (preview count + confirm, progress/completion shown)",
+        "Card size S/M/L saved; MIT License",
+        "#tags with filter chips; search covers text and tags",
+        "Checklist - [ ] items clickable on card, done/total badge",
+        "Due date with overdue/today/D-n badge",
+        "Markdown rendering (heading/bold/italic/code/list/link), escaped first",
+        "Trash: soft delete, restore, permanent delete, empty trash",
+        "Incremental card refresh (node reuse) + debounced auto-save + CSP"
+      ],
+      "memo": "OneMoreApp public name OMA-StickyMemo. Split from BuffloALL v11 (personal integrated app, not for public registration) memo module per Bufflo 2026-12-23 direction: BuffloALL System Info / Mini Player / Sticky Memo separated for distribution. Same memo schema as BuffloALL so import is lossless. Xubuntu 24.04 KDE X11 first, Arch next. Core tests + node --check + headless screenshot checked in build environment; Tauri full build / PC run not yet confirmed.",
+      "versions": [
+        {
+          "version": "v2",
+          "date": "2026-12-23",
+          "status": "이전",
+          "blocked": false,
+          "memo": "",
+          "note": "Undo delete, export backup to Downloads, card size S/M/L, MIT LICENSE. v1 and earlier do not build."
+        },
+        {
+          "version": "v1",
+          "date": "2026-12-23",
+          "status": "이전",
+          "blocked": false,
+          "memo": "",
+          "note": "First version: BuffloALL v11 post-it memo separated - square cards, 12 random saved colors, add/edit/delete(confirm)/search/pin/color/copy, local auto-save, status+completion notice, BuffloALL import, pastel caramel icon, 10 themes, EN/KO."
+        },
+        {
+          "version": "v3",
+          "date": "2026-12-24",
+          "note": "Display name unified to OMA-StickyMemo (OMA- distribution naming). No functional change."
+        },
+        {
+          "version": "v4",
+          "date": "2026-12-28",
+          "status": "최신",
+          "blocked": false,
+          "memo": "",
+          "note": "Tags/checklist/due/markdown/trash, incremental card refresh, debounced save, CSP. v3 and earlier do not build."
+        }
+      ]
+    }
+  ]
+}

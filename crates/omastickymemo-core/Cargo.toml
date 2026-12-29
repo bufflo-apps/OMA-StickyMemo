@@ -1,0 +1,11 @@
+[package]
+name = "omastickymemo-core"
+version = "0.4.0"
+edition = "2021"
+description = "OMA-StickyMemo core logic (post-it memos split from BuffloALL v11 memo module)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
